@@ -37,7 +37,7 @@ In this project I worked on some of the famous pattern searching algorithms and 
    **Status** : Open  
 
 2. **Link** : [#242](https://github.com/codeIIEST/Algorithms/pull/242)  
-   **Description** : Successfully implemented the coin change problem.## #  
+   **Description** : Successfully implemented the coin change problem.  
    **Status** : Merged  
 
 3. **Link** : [#244](https://github.com/codeIIEST/Algorithms/pull/224)  
