@@ -52,7 +52,7 @@ In this project I worked on some of the famous pattern searching algorithms and 
 5. **Link** : [#73](https://github.com/codeIIEST/Algorithms/pull/73)  
    **Description** : Successfully implemented the kadane's algorithm but this PR got closed because the 
                      directory structure of our main repository got changed.   
-   **Status **: Closed  
+   **Status**: Closed  
 
 6. **Link** : [#45](https://github.com/codeIIEST/Algorithms/pull/45)  
    **Description** : Successfully implemented the KMP pattern searching algorithm.  
